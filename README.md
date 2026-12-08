@@ -39,9 +39,6 @@ BTS SIO - Services Informatiques aux Organisations
 - Mise en place d'un VPN WireGuard
 
 ---
-## Ma veille technologique
-# Veille technologique
-
 ## Veille technologique
 
 ### L'intelligence artificielle dans la cybersécurité
