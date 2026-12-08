@@ -39,6 +39,8 @@ BTS SIO - Services Informatiques aux Organisations
 - Mise en place d'un VPN WireGuard
 
 ---
+## Ma veille technologique
+Intelligence Artificielle : dangers et avantages.
 
 ## Contact
 
