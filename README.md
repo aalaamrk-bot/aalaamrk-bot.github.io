@@ -1,8 +1,7 @@
-# MARKOUM ALAA
+# MARKOUM ALAA AMIRA
 Portifolio pro - BTS SIO
-# Bienvenue sur mon portfolio
 
-## À propos de moi
+# Bienvenue sur mon portfolio
 
 Actuellement étudiante en deuxième année de BTS SIO
 option SISR, dans mon portfolio je vous
@@ -41,30 +40,6 @@ BTS SIO - Services Informatiques aux Organisations
 
 ---
 
-## Mes expériences professionnelles
-
-À compléter.
-
----
-
-## Ma veille technologique
-
-À compléter.
-
----
-
-## Mon tableau de synthèse
-
-À compléter.
-
----
-
-## Mon CV
-
-À compléter.
-
----
-
 ## Contact
 
-À compléter.$$$$$$$$££££
+E-Mail : markoumamira@gmail.com
